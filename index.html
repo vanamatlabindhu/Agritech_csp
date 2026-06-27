@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AgriTech CSP App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌾 AgriTech Assistant</h1>
+
+<input type="text" id="village" placeholder="Enter Village Name">
+
+<select id="crop">
+    <option value="">Select Crop</option>
+    <option value="rice">Rice</option>
+    <option value="wheat">Wheat</option>
+    <option value="maize">Maize</option>
+    <option value="cotton">Cotton</option>
+    <option value="lemon">Lemon</option>
+</select>
+
+<br>
+
+<button onclick="startApp()">📍 Get Farm Data</button>
+
+<div id="result">Ready...</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
